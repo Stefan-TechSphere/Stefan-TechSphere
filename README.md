@@ -28,7 +28,9 @@ These repositories document earlier academic, learning and personal development 
 
 ## Infrastructure and security
 
-I maintain a private lab for practical infrastructure, networking and security learning. Detailed configurations, internal network information and operational material are intentionally kept private. Public technical write-ups will be added only after they have been reviewed and sanitised.
+I maintain a private lab for practical infrastructure, networking and security learning. Detailed configurations, internal network information and operational material are intentionally kept private.
+
+- [Homelab infrastructure and network redesign](case-studies/homelab-infrastructure-network-redesign.md) — a sanitised, in-progress case study covering virtualisation, segmentation, Linux administration and security monitoring.
 
 ## Current development focus
 
