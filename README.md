@@ -1,65 +1,38 @@
-# Hi, I'm Stefan de Bruin! 👋
+# Stefan de Bruin
 
-**Junior Web Developer** | Founder of [**TechSphere Technologies**](https://techspheretechnologies.com)  
-I’m passionate about building responsive, user-focused websites and applications that help businesses grow.
+**IT Infrastructure & Cybersecurity | Networking | Systems Administration**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Now-blue)](https://portfolio.techspheretechnologies.com)
-[![Email](https://img.shields.io/badge/Email-stefandb910@gmail.com-blue)](mailto:stefandb910@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/stefan-techsphere/)
+I'm an IT professional working across technical support, systems administration and network infrastructure, with a growing focus on cybersecurity and security operations.
 
----
+I enjoy understanding how systems fit together, troubleshooting difficult technical problems, improving reliability and documenting practical solutions. My learning approach is hands-on: build, test, investigate, document and improve.
 
-## 🚀 Tech Stack
+## Areas of interest
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+- **Infrastructure & virtualisation:** Proxmox, Linux servers and infrastructure operations
+- **Networking:** TCP/IP, DNS, VLANs, routing, switching and network troubleshooting
+- **Systems administration:** Windows and Linux administration
+- **Network security:** Firewalls, segmentation, access control and secure network design
+- **Security operations:** Wazuh, SIEM concepts, log analysis and incident investigation
+- **Development & automation:** Python, Bash, JavaScript, C++ and C#
 
-**Backend**  
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+## Selected work
 
-**Database**  
-MySQL
+This profile brings together practical infrastructure work, learning projects and software development:
 
-**Tools**  
-VSCode • Git • GitHub • cPanel • File Manager • Canva
+- **Infrastructure and networking:** lab architecture, network redesign, segmentation and administration
+- **Security learning:** monitoring, log analysis and security-focused exercises
+- **Software development:** academic projects, JavaScript applications and web projects
 
-**Deployment**  
-Manual Hosting • GitHub Pages (Coming soon)
+Project repositories will include their scope, technologies, implementation notes, limitations and lessons learned. Where a project is ongoing, it will be labelled accordingly.
 
----
+## Current development focus
 
-## 📂 Featured Projects
+I'm continuing to develop practical capability in network security and SOC operations alongside my IT infrastructure experience. I value clear documentation, repeatable troubleshooting and evidence-based problem solving.
 
-### 🚀 Portfolio Website  
-> A fully responsive, professionally branded portfolio with 6 interactive project demos.  
-> Built with HTML, Tailwind CSS, and custom UI/UX for each case study.
+## Connect
 
-🌐 [Live Site](https://portfolio.techspheretechnologies.com)  
-📁 [View Code](https://github.com/Stefan-TechSphere/techsphere-portfolio)
-
-### 🌟 College Website Project  
-> A PHP-based collaborative school project showcasing teamwork and backend implementation.
-
-### ♠️ Blackjack Game  
-> A JavaScript game built while learning DOM manipulation and game logic.
-
-### 🧩 Scrimba Practice Apps  
-> Mini frontend apps built during JavaScript training using Scrimba.
+- [LinkedIn](https://www.linkedin.com/in/stefan-techsphere/)
 
 ---
 
-## 📫 Let’s Connect
-
-- 📧 Email: [stefandb910@gmail.com](mailto:stefandb910@gmail.com)  
-- 💼 LinkedIn: [Stefan de Bruin](https://www.linkedin.com/in/stefan-techsphere/)  
-- 🌐 Portfolio: [portfolio.techspheretechnologies.com](https://portfolio.techspheretechnologies.com)
-
----
-
-## ⚡ Fun Fact
-
-> I lead by example, take pride in going the extra mile, and aim to deliver high-quality work — from a single landing page to a full application ecosystem.
+*This is a personal technical portfolio. Views and project work are my own. Sensitive infrastructure details, credentials and third-party information are intentionally excluded.*
