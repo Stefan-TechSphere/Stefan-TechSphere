@@ -12,18 +12,23 @@ I enjoy understanding how systems fit together, troubleshooting difficult techni
 - **Networking:** TCP/IP, DNS, VLANs, routing, switching and network troubleshooting
 - **Systems administration:** Windows and Linux administration
 - **Network security:** Firewalls, segmentation, access control and secure network design
-- **Security operations:** Wazuh, SIEM concepts, log analysis and incident investigation
+- **Security operations:** SIEM concepts, log analysis and incident investigation
 - **Development & automation:** Python, Bash, JavaScript, C++ and C#
 
-## Selected work
+## Selected public projects
 
-This profile brings together practical infrastructure work, learning projects and software development:
+These repositories document earlier academic, learning and personal development work. They are part of my technical progression; my current professional focus is infrastructure and cybersecurity.
 
-- **Infrastructure and networking:** lab architecture, network redesign, segmentation and administration
-- **Security learning:** monitoring, log analysis and security-focused exercises
-- **Software development:** academic projects, JavaScript applications and web projects
+| Project | What it demonstrates |
+|---|---|
+| [College Website](https://github.com/stefan-debruin/College-Website) | Collaborative PHP, HTML and CSS academic project |
+| [Scrimba Apps](https://github.com/stefan-debruin/ScrimbaApps) | JavaScript fundamentals and DOM interaction |
+| [Blackjack Game](https://github.com/stefan-debruin/BlackJack-Game) | Browser-based JavaScript game logic |
+| [Birthday.exe](https://github.com/stefan-debruin/birthday-exe) | Creative front-end interaction with HTML, CSS and JavaScript |
 
-Project repositories will include their scope, technologies, implementation notes, limitations and lessons learned. Where a project is ongoing, it will be labelled accordingly.
+## Infrastructure and security
+
+I maintain a private lab for practical infrastructure, networking and security learning. Detailed configurations, internal network information and operational material are intentionally kept private. Public technical write-ups will be added only after they have been reviewed and sanitised.
 
 ## Current development focus
 
