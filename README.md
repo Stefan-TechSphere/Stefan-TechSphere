@@ -32,6 +32,7 @@ I maintain a private lab for practical infrastructure, networking and security l
 
 - [Homelab infrastructure and network redesign](case-studies/homelab-infrastructure-network-redesign.md) — a sanitised, in-progress case study covering virtualisation, Linux administration, storage and security monitoring.
 - [Network segmentation and firewall redesign](case-studies/network-segmentation-firewall-redesign.md) — an in-progress case study covering VLAN design, routing, firewall policy, DNS and validation.
+- [Wazuh endpoint monitoring and SIEM learning](case-studies/wazuh-endpoint-monitoring-siem-learning.md) — practical exposure to endpoint agents, security telemetry and alert-triage fundamentals.
 
 ## Current development focus
 
