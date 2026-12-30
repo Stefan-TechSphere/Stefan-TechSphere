@@ -34,6 +34,7 @@ I maintain a private lab for practical infrastructure, networking and security l
 - [Network segmentation and firewall redesign](case-studies/network-segmentation-firewall-redesign.md) — an in-progress case study covering VLAN design, routing, firewall policy, DNS and validation.
 - [Wazuh endpoint monitoring and SIEM learning](case-studies/wazuh-endpoint-monitoring-siem-learning.md) — practical exposure to endpoint agents, security telemetry and alert-triage fundamentals.
 - [Systems administration and technical support](case-studies/systems-administration-technical-support.md) — Windows and Linux administration, structured troubleshooting and operational practices.
+- [Linux server storage administration and recovery](case-studies/linux-server-storage-administration-recovery.md) — storage troubleshooting, RAID concepts, filesystems and recovery planning.
 
 ## Current development focus
 
