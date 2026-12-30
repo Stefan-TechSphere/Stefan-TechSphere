@@ -30,7 +30,8 @@ These repositories document earlier academic, learning and personal development 
 
 I maintain a private lab for practical infrastructure, networking and security learning. Detailed configurations, internal network information and operational material are intentionally kept private.
 
-- [Homelab infrastructure and network redesign](case-studies/homelab-infrastructure-network-redesign.md) — a sanitised, in-progress case study covering virtualisation, segmentation, Linux administration and security monitoring.
+- [Homelab infrastructure and network redesign](case-studies/homelab-infrastructure-network-redesign.md) — a sanitised, in-progress case study covering virtualisation, Linux administration, storage and security monitoring.
+- [Network segmentation and firewall redesign](case-studies/network-segmentation-firewall-redesign.md) — an in-progress case study covering VLAN design, routing, firewall policy, DNS and validation.
 
 ## Current development focus
 
